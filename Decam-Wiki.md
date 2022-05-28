@@ -20,7 +20,10 @@ Flask, Python, Pytorch, OpenCV
 
 ## Open Source
 Detectron2 (https://github.com/facebookresearch/detectron2)
+ContactHands (https://github.com/cvlab-stonybrook/ContactHands)
 
+## How to Install (Windows 10)
+s
 ## How to use
 ![그림1](https://user-images.githubusercontent.com/76056286/169991224-58992b10-8711-47f7-8314-4a085219bd0d.png)
 Click the icon decam
