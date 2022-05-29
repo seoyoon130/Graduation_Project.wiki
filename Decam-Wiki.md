@@ -23,9 +23,12 @@ Detectron2 (https://github.com/facebookresearch/detectron2)
 ContactHands (https://github.com/cvlab-stonybrook/ContactHands)
 
 ## How to Install (Windows 10)
-s
+#1. Install Detectron2 
+
 ## How to use
 ![그림1](https://user-images.githubusercontent.com/76056286/169991224-58992b10-8711-47f7-8314-4a085219bd0d.png)
 Click the icon decam
+---
+
 ![그림2](https://user-images.githubusercontent.com/76056286/169991231-b4212826-2000-4e5e-8192-77adbb3882fa.png)
 ![그림3](https://user-images.githubusercontent.com/76056286/169991234-75215d00-58d8-4daa-be65-7a49ad94b46a.png)
