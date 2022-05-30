@@ -29,15 +29,15 @@ Cuda : 10.2 ver
 Andaconda : python 3.8.3 - 2020.7 Release 
 Pytorch : 1.11.0 + cpu
 
-#1. Install Detectron2 
-1-1. Install Anaconda 4.8.3
+# Install Detectron2 
+1. Install Anaconda 4.8.3
 - Please Using Anaconda virtual environment prompt
 
-1-2. Install Cuda 10.2
+2.  Install Cuda 10.2
 - Please install loca environment
 - https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Windows&target_arch=x86_64&target_version=10
 
-1-3. Create Anaconda virtual Environment 
+3. Create Anaconda virtual Environment 
 
     #Check virtual environemnt
     conda info --envs
@@ -48,13 +48,13 @@ Pytorch : 1.11.0 + cpu
     #Activate conda virtual environment 
     conda activate **(해당 환경 주소)
 
-1-4. Install Pytorch (On Anaconda environment)
+4. Install Pytorch (On Anaconda environment)
 
     conda install pytorch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0 cudatoolkit=10.2 -c pytorch
 
-1-5. Reinstall Microsoft Visual Studio
+5. Reinstall Microsoft Visual Studio
 
-1-6. Install Cython, Prococotools, OpenCv
+6. Install Cython, Prococotools, OpenCv
 (On Virtual Environment)
 ```
 pip install cython
@@ -62,7 +62,7 @@ pip install “git+https://github.com/philferriere/cocoapi.git#egg=pycocotools&s
 python -m pip install opencv-python ipython scipy scikit-image
 ```
 
-1-7. Git clone Detectron2 
+7. Git clone Detectron2 
 (Check install git)
 ```null
 git clone https://github.com/facebookresearch/detectron2.git --branch v0.1.1 detectron2_v0.1.1
@@ -73,8 +73,7 @@ python -m pip install -e
 git clone https://github.com/cvlab-stonybrook/ContactHands.git
 cd ContactHands
 ```
-
-1-8. Please Check Intall well
+8. Please Check Intall well
 [https://github.com/yogeshkumarpilli/detectron2/blob/master/tests/test_window.py](https://github.com/yogeshkumarpilli/detectron2/blob/master/tests/test_window.py)
 -> test_window in tests
 
