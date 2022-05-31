@@ -39,18 +39,18 @@ Pytorch : 1.11.0 + cpu
 
 3. Create Anaconda virtual Environment 
 
-    #Check virtual environemnt
-    conda info --envs
+   ` #Check virtual environemnt`
+    `conda info --envs`
   
-    #Create conda create
-    conda create -p myenvs python==3.7
+    `#Create conda create`
+    `conda create -p myenvs python==3.7`
     
-    #Activate conda virtual environment 
-    conda activate **(해당 환경 주소)
+    `#Activate conda virtual environment `
+    `conda activate **(해당 환경 주소)`
 
 4. Install Pytorch (On Anaconda environment)
 
-    conda install pytorch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0 cudatoolkit=10.2 -c pytorch
+   ` conda install pytorch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0 cudatoolkit=10.2 -c pytorch`
 
 5. Reinstall Microsoft Visual Studio
 
@@ -64,21 +64,26 @@ python -m pip install opencv-python ipython scipy scikit-image
 
 7. Git clone Detectron2 
 (Check install git)
-```null
-git clone https://github.com/facebookresearch/detectron2.git --branch v0.1.1 detectron2_v0.1.1
-cd detectron2_v0.1.1
-git checkout db1614e
-python -m pip install -e
 
-git clone https://github.com/cvlab-stonybrook/ContactHands.git
-cd ContactHands
-```
+`git clone https://github.com/facebookresearch/detectron2.git --branch v0.1.1 detectron2_v0.1.1`
+`cd detectron2_v0.1.1`
+`git checkout db1614e`
+`python -m pip install -e`
+
+`git clone https://github.com/cvlab-stonybrook/ContactHands.git`
+`cd ContactHands`
+
 8. Please Check Intall well
 [https://github.com/yogeshkumarpilli/detectron2/blob/master/tests/test_window.py](https://github.com/yogeshkumarpilli/detectron2/blob/master/tests/test_window.py)
 -> test_window in tests
 
 ![](https://media.vlpt.us/images/seoyoon130/post/e0f9e794-76ee-4bb1-8285-ad9a43ec6d0b/image.png)
 ![](https://media.vlpt.us/images/seoyoon130/post/fe943fc9-0ed8-46b6-afeb-e3038a1ac553/image.png)
+
+#Install Decam
+`git clone https://github.com/seoyoon130/Graduation_Project.git`
+
+#Enter android app
 
 ## How to use
 1. Click the Decam Icon
